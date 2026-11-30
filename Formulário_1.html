@@ -1,74 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Exemplo de formulários</title>
     <style>
-        body{
+        body {
             background-color: lightskyblue;
             font-family: calibri;
             font-size: 22px;
             text-align: justify;
         }
-        h1{
+
+        h1 {
             font-family: calibri;
             font-size: 35px;
             color: blue;
             text-align: center;
         }
-        form{
+
+        form {
             margin-left: 100px;
         }
     </style>
 </head>
+
 <body>
-    <h1>Exemplo de formulários 1</h1>
+    <h1>Exemplo de formulários nº1</h1>
     <form action="" method="post">
-    <fieldset>
-    <legend>Dados pessoais</legend>
-    <br>
-    <table>
-    <tr>
-    <td><label for="nomep">Nome: </label></td>
-    <td><input type="text" name="nomep" maxlength="150" size="100" required></td>
-    <tr>
-    <td><label for="morada">Morada: </label></td>
-    <td><input type="text" name="morada" maxlength="150" size="100" required></td>
-    <tr>
-    <td><label for="email">Email: </label></td>
-    <td><input type="email" name="email" size="100" required></td>
-    <label for="telemovel">Telemóvel: </label>
-    <input type="number" name="telemovel" required>
-    <label for="datanasc">Data de nascimento: </label>
-    <input type="date" name="datanasc">
-    </table>
-    </fieldset>
-    <fieldset>
-        <legend>Dados complementares</legend>
-        <br>
-        <label for="estado">Estado Civil: </label>
-        <input type="radio" name="estado" value="S">Solteiro
-        <input type="radio" name="estado" value="C">Casado
-        <input type="radio" name="estado" value="C">Viúvo
-        <input type="radio" name="estado" value="C">Divorcíado <br>
-        <label for="regiao">Região: </label>
-        <select name="regiao" id="regiao">
-            <option value="1">Norte</option>
-            <option value="2">Centro</option>
-            <option value="3">Sul</option>
-        </select><br>
-        <label for="desportos">Desportos Favoritos: </label>
-        <input type="checkbox" id="desporto 1" value="1">Futebol
-        <input type="checkbox" id="desporto 2" value="1">Voleibol
-        <input type="checkbox" id="desporto 3" value="1" checked>Padel
-        <input type="checkbox" id="desporto 4" value="1">Andebol
-        
+        <fieldset>
+            <legend>Dados pessoais</legend>
+            <br>
+            <table>
+                <tr>
+                    <td><label for="nomep">Nome: </label></td>
+                    <td><input type="text" name="nomep" maxlength="100" size="100" required></td>
+                <tr>
+                    <td><label for="morada">Morada:</label></td>
+                    <td><input type="text" name="morada" maxlength="150" size="150" required></td>
 
-    </fieldset>
-    <center><input type="submit" value="Submeter Formulário"></center> 
-    
+                <tr>
+                    <td><label for="email">Email:</label></td>
+                    <td><input type="email" name="email" size="50" required></td>
+                <tr>
+                    <td><label for="telemovel">Telemóvel:</label></td>
+                    <td><input type="number" name="telemovel" required></td>
+                <tr>
+                    <td><label for="datanasc">Data de nascimento:</label></td>
+                    <td><input type="date" name="datanasc"></td>
+                <tr>
+                    <td><label for="senha">Password:</label></td>
+                    <td><input type="password" name="senha"></td>
+            </table>
+        </fieldset>
+        <fieldset>
+            <legend>Dados complementares</legend>
+            <br>
+            <label for="estado">Estado civil:</label>
+            <input type="radio" name="estado" value="S">Solteiro
+            <input type="radio" name="estado" value="C">Casado
+            <input type="radio" name="estado" value="V">Viúvo
+            <input type="radio" name="estado" value="D">Divorciado <br>
+            <label for="regiao">Região:</label>
+            <select name="regiao" id="regiao">
+                <option value="1">Norte</option>
+                <option value="2">Centro</option>
+                <option value="3">Sul</option>
+            </select><br>
+            <label for="desporto">Desporto favoritos:</label>
+            <input type="checkbox" id="desporto 1" value="1">Futebol
+            <input type="checkbox" id="desporto 2" value="1">Voleibol
+            <input type="checkbox" id="desporto 3" value="1" checked>Padel
+            <input type="checkbox" id="desporto 4" value="1">Andebol
 
+
+        </fieldset>
+        <center><input type="submit" value="Submeter formulário"></center>
     </form>
 </body>
+
 </html>
