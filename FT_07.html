@@ -3,44 +3,60 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ficha nª7</title>
+    <title>Ficha de Inscriçao</title>
     <style>
         h1{
-            font-family: Arial, Helvetica, sans-serif;
-            text-align: center;
-            font-size: 40px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        text-align: center;
+            font-size: 50px;
             color: black;
         }
     </style>
 </head>
 <body>
     <h1>Ficha de Inscrição</h1>
-    <form action="">
-        <fieldset>
-            <label for="nomep">Nome:</label>
-            <input type="text" name="nomep" maxlength="100" size="100" required>
+    <form action="" method="post">
 
-            <label for="cartac">Cartão de Cidade:</label>
-            <input type="text" name="cartac" maxlength="50" size="50" required>
+        <label for="nomep">Nome:</label>
+        <input type="text" name="nomep" maxlength="50" size="50" required>
+         <br>
+         <br>
+        <label for="cartc">Cartão de Cidadão:</label>
+        <input type="text" name="cartc" maxlength="50" size="50" required>
 
-            <label for="nif">NIF:</label>
-            <input type="text" name="nif" maxlength="50" size="50" required>
-
-            <label for="morada">Morada:</label>
-            <input type="text" name="morada" maxlength="100" size="100" required>
-
-            <label for="email">Email:</label>
-            <input type="text" name="email" maxlength="50" size="50" required>
-
-            <label for="sexo">Sexo</label>
-            <select name="sexo" id="sexo"></select>
+        <label for="nif">NIF:</label>
+        <input type="text" name="nif" maxlength="50" size="50" required>
+        <br>
+        <br>
+        <label for="morada">Morada:</label>
+        <input type="text" name="morada" maxlength="100" size="100" required>
+        <br>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" name="email" size="50" required>
+        <br>
+        <br>
+        <label for="sexo">Sexo:</label>
+        <select name="sexo" id="sexo">
             <option value="1">Masculino</option>
-            <option value="2">Feminino</option>
-
-
-        </fieldset>
+            <option value="2">Femnino</option>
+        </select>
+        
+        <label for="data">Data de Nascimento:</label>
+        <input type="date" name="data">
+        <br>
+        <br>
+        <label for="estado">Situação Civil:</label>
+        <input type="radio" name="estado" value="S">Solteiro
+        <input type="radio" name="estado" value="C">Casado(a)
+        <input type="radio" name="estado" value="V">Viúvo(a) 
+        <br> 
+        <br> 
+        <input type="submit" value="Submeter">
+        <br>
+        <br>
+        <center><input type="reset" value="Limpar"></center>
 
     </form>
-
 </body>
 </html>
